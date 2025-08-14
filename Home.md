@@ -1,7 +1,7 @@
 
 
 1. CSP의 Global/Regional/Zonal 서비스 개념 이해 문제: [[https://learn.microsoft.com/en-us/azure/reliability/regions-nonregional-services]]
-2. PaaS DBMS의 특성 이해: [[https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview?view=azuresql]]
+2. PaaS DBMS의 특성 이해: [[https://learn.microsoft.com/ko-KR/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview?view=azuresql]]
 3. Azure Resource Network 접근 제어 및 Private 구성 
    * [[https://learn.microsoft.com/en-us/azure/storage/common/storage-private-endpoints]]
    * [[https://learn.microsoft.com/en-us/azure/private-link/disable-private-endpoint-network-policy?tabs=network-policy-portal]]

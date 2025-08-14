@@ -7,7 +7,7 @@
    * [[https://learn.microsoft.com/ko-KR/azure/private-link/disable-private-endpoint-network-policy?tabs=network-policy-portal]]
 4. 각 Azure 자원의 가용성 구성의 특징에 대한 이해
    * Availability Set [[https://learn.microsoft.com/ko-KR/azure/virtual-machines/availability-set-overview]]
-   * LB : [[https://learn.microsoft.com/en-us/azure/reliability/reliability-load-balancer?toc=%2Fazure%2Fload-balancer%2Ftoc.json&bc=%2Fazure%2Fload-balancer%2Fbreadcrumb%2Ftoc.json]]
+   * LB : [[https://learn.microsoft.com/ko-KR/azure/reliability/reliability-load-balancer?toc=%2Fazure%2Fload-balancer%2Ftoc.json&bc=%2Fazure%2Fload-balancer%2Fbreadcrumb%2Ftoc.json]]
    * VPN Gateway: [[https://learn.microsoft.com/ko-kr/azure/vpn-gateway/vpn-gateway-about-vpngateways]]
 
 

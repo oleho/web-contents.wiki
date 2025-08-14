@@ -3,10 +3,10 @@
 1. CSP의 Global/Regional/Zonal 서비스 개념 이해 문제: [[https://learn.microsoft.com/en-us/azure/reliability/regions-nonregional-services]]
 2. PaaS DBMS의 특성 이해: [[https://learn.microsoft.com/ko-KR/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview?view=azuresql]]
 3. Azure Resource Network 접근 제어 및 Private 구성 
-   * [[https://learn.microsoft.com/en-us/azure/storage/common/storage-private-endpoints]]
-   * [[https://learn.microsoft.com/en-us/azure/private-link/disable-private-endpoint-network-policy?tabs=network-policy-portal]]
+   * [[https://learn.microsoft.com/ko-KR/azure/storage/common/storage-private-endpoints]]
+   * [[https://learn.microsoft.com/ko-KR/azure/private-link/disable-private-endpoint-network-policy?tabs=network-policy-portal]]
 4. 각 Azure 자원의 가용성 구성의 특징에 대한 이해
-   * Availability Set [[https://learn.microsoft.com/en-us/azure/virtual-machines/availability-set-overview]]
+   * Availability Set [[https://learn.microsoft.com/ko-KR/azure/virtual-machines/availability-set-overview]]
    * LB : [[https://learn.microsoft.com/en-us/azure/reliability/reliability-load-balancer?toc=%2Fazure%2Fload-balancer%2Ftoc.json&bc=%2Fazure%2Fload-balancer%2Fbreadcrumb%2Ftoc.json]]
    * VPN Gateway: [[https://learn.microsoft.com/ko-kr/azure/vpn-gateway/vpn-gateway-about-vpngateways]]
 
@@ -24,7 +24,7 @@
   * (https://learn.microsoft.com/ko-kr/azure/storage/blobs/lifecycle-management-overview)
   * (https://learn.microsoft.com/ko-kr/azure/storage/blobs/storage-blob-event-overview)
 * VNet 구성시 Inbound(LB), Outbound(NAT)구성방법과 기술구조/네트웍 흐름 이해
-  * (https://learn.microsoft.com/en-us/azure/nat-gateway/nat-gateway-design)
+  * (https://learn.microsoft.com/ko-KR/azure/nat-gateway/nat-gateway-design)
 * Saving Plan, Reserved Instance을 활용한 비용절감 방안 이해
   * (https://learn.microsoft.com/ko-kr/azure/cost-management-billing/savings-plan/savings-plan-compute-overview)
 * Azure Storage Account  특징과 차이
@@ -61,7 +61,7 @@
   * (https://learn.microsoft.com/ko-kr/azure/aks/enable-authentication-microsoft-entra-id)
 * Container 기본 개념 및 Dockerfile 이해
 * Support VM OS SKU 및 Migration 방법(제약사항)
-  * (https://learn.microsoft.com/en-us/azure/migrate/server-migrate-overview?view=migrate-classic)
+  * (https://learn.microsoft.com/ko-KR/azure/migrate/server-migrate-overview?view=migrate-classic)
 * AKS 장애 대응:Node Not Ready,POD  Pending 등 이슈 원인 파악 및 대응방법 이해
 * Azure Network의 암호화 방식 단답식
 * AKS의 이슈상황 원인과 대응방안 역량: POD Faile, FackOff, POD Schedule Design, Nodegroup scale in 시 고래해야할 POD Life Cycle 설정

@@ -9,6 +9,8 @@ Region (지역/리전) | 데이터 센터의 물리적 위치 (예: Korea Centra
 Availability Zone (AZ) | 한 리전 내의 물리적으로 분리된 데이터 센터 영역. 고가용성 아키텍처에 사용.
 Management Group (관리 그룹) | 여러 구독을 묶어 정책(Policy), RBAC 권한, 거버넌스 규칙을 적용할 수 있는 계층. 트리 구조로 조직 단위 관리 가능.
 
+Tenant → Management Group → Subscription → Resource Group → Resource
+
 * Tenant (테넌트) : Azure AD(현재는 Entra ID)에서 조직 단위. 회사 전체의 보안 경계선.
 * Subscription (구독) : 비용 청구 단위. 리소스를 배치하는 ‘그릇’.
 * Resource Group (리소스 그룹) : 동일한 수명주기를 가진 리소스를 모아놓는 논리적 컨테이너.

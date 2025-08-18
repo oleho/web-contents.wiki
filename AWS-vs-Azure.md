@@ -11,7 +11,8 @@ NoSQL DB | Cosmos DB | DynamoDB
 데이터 웨어하우스 | Synapse Analytics | Amazon Redshift
 캐시 | Azure Cache for Redis | Amazon ElastiCache
 네트워킹 (VPC) | Virtual Network (VNet) | VPC (Virtual Private Cloud)
-로드밸런서 | Azure Load Balancer / Application Gateway | Elastic Load Balancing (ALB, NLB)
+로드밸런서(L4) | Azure Load Balancer | Network Load Balancing (NLB)
+로드밸런서(L7) | Azure Application Gateway | Application Load Balancing (ALB)
 CDN | Azure CDN / Azure Front Door | Amazon CloudFront
 DNS | Azure DNS | Amazon Route 53
 모니터링/로깅 | Azure Monitor / Log Analytics | Amazon CloudWatch / CloudTrail

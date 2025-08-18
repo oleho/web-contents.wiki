@@ -7,6 +7,7 @@ Resource (리소스) | Azure에서 생성되는 개별 서비스 인스턴스 (�
 Resource Group (리소스 그룹) | 관련된 리소스들을 묶어 관리하는 컨테이너. 삭제하면 그룹 안의 모든 리소스도 삭제됨.
 Region (지역/리전) | 데이터 센터의 물리적 위치 (예: Korea Central, East US).
 Availability Zone (AZ) | 한 리전 내의 물리적으로 분리된 데이터 센터 영역. 고가용성 아키텍처에 사용.
+Management Group (관리 그룹) | 여러 구독을 묶어 정책(Policy), RBAC 권한, 거버넌스 규칙을 적용할 수 있는 계층. 트리 구조로 조직 단위 관리 가능.
 
 * Tenant (테넌트) : Azure AD(현재는 Entra ID)에서 조직 단위. 회사 전체의 보안 경계선.
 * Subscription (구독) : 비용 청구 단위. 리소스를 배치하는 ‘그릇’.

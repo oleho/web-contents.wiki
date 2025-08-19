@@ -38,9 +38,6 @@ https://learn.microsoft.com/ko-kr/azure/governance/management-groups/overview
 난이도: 하
 Top50여부: Y
 
-
-***
-
 ***
 
 
@@ -83,7 +80,7 @@ https://learn.microsoft.com/ko-kr/azure/governance/policy/overview
 난이도: 중
 Top50여부: Y
 
-
+***
 
 문항 3.
 장전임은 신규 프로젝트 팀을 위해 Azure 환경을 표준화된 구성으로 신속하게 배포해야 하는 임무를 받
